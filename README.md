@@ -6,7 +6,6 @@
 
 ## 📋 요약 (Executive Summary)
 
-- **데이터셋:** [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic/data)
 - **데이터:** Titanic Survival Predictions (Kaggle)
 - **규모:** 1,309 관측치 × 11 변수 (중복 제거 후)
 - **문제 유형:** 이진 분류 (생존/사망 예측)
